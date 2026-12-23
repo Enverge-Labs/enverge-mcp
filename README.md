@@ -1,6 +1,6 @@
 # Enverge MCP server
 
-Let an AI app rent and manage GPU machines on [Enverge](https://enverge.ai): NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio, reached over SSH and billed by the hour.
+Let an AI app rent and manage GPU machines on [Enverge](https://enverge.ai): NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio, reached over SSH and billed by the minute.
 
 The server is hosted; there is nothing to install. URL: `https://api.enverge.ai/api/mcp` (Streamable HTTP).
 

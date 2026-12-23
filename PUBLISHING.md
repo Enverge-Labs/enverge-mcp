@@ -22,8 +22,8 @@ Answers for each portal step:
 2. **Tools:** five, synced from the server; each has a title; the three reads are read-only and `create_instance` and `delete_instance` are destructive.
 3. **Listing:**
    - Name: Enverge
-   - One-liner: Rent GPU machines from Claude: create, check and delete NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio instances, reached over SSH and billed by the hour.
-   - Description: Enverge rents GPU machines, called instances, that you reach over SSH. With this connector Claude can list your instances and SSH keys, show an instance's live status, create an instance on the GPU type you pick, and delete one. An instance is billed by the hour from creation until deletion, and deleting it erases its disks, so both are marked as changing your account and Claude asks you before running them. You sign in with your Enverge account and allow the connector once; you can disconnect it at any time under Settings, API keys, Connected apps.
+   - One-liner: Rent GPU machines from Claude: create, check and delete NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio instances, reached over SSH and billed by the minute.
+   - Description: Enverge rents GPU machines, called instances, that you reach over SSH. With this connector Claude can list your instances and SSH keys, show an instance's live status, create an instance on the GPU type you pick, and delete one. An instance is billed by the minute from creation until deletion, and deleting it erases its disks, so both are marked as changing your account and Claude asks you before running them. You sign in with your Enverge account and allow the connector once; you can disconnect it at any time under Settings, API keys, Connected apps.
    - Categories: developer tools, infrastructure (pick the closest the portal offers).
    - Documentation: this repository's README.
    - Privacy policy: https://enverge.ai/terms#privacy
