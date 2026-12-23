@@ -23,7 +23,8 @@
   ],
   "repository": {
     "url": "https://github.com/Enverge-Labs/enverge-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1508674903"
   },
   "remotes": [
     {
