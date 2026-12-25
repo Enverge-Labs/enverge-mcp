@@ -1,5 +1,7 @@
 # Enverge MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-enverge-labs-enverge-mcp-accbce08/badge.svg)](https://www.tensorblock.co/mcp/servers/github-enverge-labs-enverge-mcp-accbce08)
+
 Let an AI app rent and manage GPU machines on [Enverge](https://enverge.ai): NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio, reached over SSH and billed by the minute.
 
 The server is hosted; there is nothing to install. URL: `https://api.enverge.ai/api/mcp` (Streamable HTTP).
